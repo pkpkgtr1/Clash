@@ -4,7 +4,7 @@ payload:
   - DOMAIN-SUFFIX,qnlycc.cn
   - DOMAIN-SUFFIX,biacea.cn
   - DOMAIN-SUFFIX,yeguodj.com
-  - DOMAIN-SUFFIX,vojggi.cn,no-resolve
+  - DOMAIN-SUFFIX,vojggi.cn
   - IP-CIDR,3.169.36.0/22,no-resolve
   - IP-CIDR,3.169.136.0/22,no-resolve
   - IP-CIDR,13.249.181.0/22,no-resolve
